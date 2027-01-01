@@ -117,14 +117,6 @@ Cron is configured to execute the automatic backup check every five minutes.
 - Add email notifications for backup failures.
 - Integrate automatic backup cleanup with Cron.
 
-## Author
-
-**Mahek Gupta**
-
-Cloud & DevOps Engineering
-
-- LinkedIn: https://www.linkedin.com/in/mahek-gupta-b834a8338/
-
 
 ## Screenshots
 
@@ -142,3 +134,13 @@ Cloud & DevOps Engineering
 
 ### System Architecture
 ![Linux Backup Guardian Architecture](screenshots/architecture.png)
+
+
+## Author
+
+**Mahek Gupta**
+
+Cloud & DevOps Engineering
+
+- LinkedIn: https://www.linkedin.com/in/mahek-gupta-b834a8338/
+
