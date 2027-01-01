@@ -123,5 +123,4 @@ Cron is configured to execute the automatic backup check every five minutes.
 
 Cloud & DevOps Engineering
 
-- GitHub: https://github.com/Mahek-319
 - LinkedIn: https://www.linkedin.com/in/mahek-gupta-b834a8338/
