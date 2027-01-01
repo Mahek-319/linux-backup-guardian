@@ -124,3 +124,21 @@ Cron is configured to execute the automatic backup check every five minutes.
 Cloud & DevOps Engineering
 
 - LinkedIn: https://www.linkedin.com/in/mahek-gupta-b834a8338/
+
+
+## Screenshots
+
+### Project Structure
+![Project Structure](screenshots/project-structure.png)
+
+### Backup Creation
+![Backup Creation](screenshots/backup-created.png)
+
+### SHA256 Integrity Verification
+![SHA256 Verification](screenshots/checksum-verification.png)
+
+### Cron Automation
+![Cron Automation](screenshots/cron-automation.png)
+
+### System Architecture
+![Linux Backup Guardian Architecture](screenshots/architecture.png)
