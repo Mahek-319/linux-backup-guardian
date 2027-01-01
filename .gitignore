@@ -1,0 +1,17 @@
+# Generated backup archives
+backups/*.tar.gz
+backups/*.sha256
+
+# Runtime logs
+logs/*.log
+
+# Local checksum state
+config/source_checksum.sha256
+
+# Backup copies
+*.bak
+*.test
+
+# Temporary files
+*.tmp
+
